@@ -26,7 +26,7 @@
 <p align="left">
 <a href="https://dev.to/allan_cheruiyot_k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="allan_cheruiyot_k" height="30" width="40" /></a>
 <a href="https://twitter.com/allancheru64962" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="allancheru64962" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/allancheruiyot/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/allancheruiyot/" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/allancheruiyot/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/allancheruiyot/" height="30" width="40" /></a>
 <a href="https://hashnode.com/@allancheruiyotk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@allancheruiyotk" height="30" width="40" /></a>
 <a href="https://medium.com/@allancheruiyot1679" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@allancheruiyot1679" height="30" width="40" /></a>
 </p>
