@@ -1,18 +1,18 @@
 <h1 align="center">Hi 👋, I'm Allan Cheruiyot</h1>
-<h3 align="center">I am an aspiring Software Engineer with hands-on experience in full-stack development (React, Java, Spring Boot, MySQL & Postgresql) and growing expertise in cloud computing (AWS & GCP) and DevOps. Passionate about building scalable, secure digital solutions, I’m seeking opportunities in Software Engineering and Cloud Engineering roles to contribute to innovative, impact-driven projects.</h3>
+<h3 align="center">I am an aspiring Software Engineer on test with hands-on experience in full-stack development (React, Java, Spring Boot, MySQL & Postgresql) and growing expertise in Software Quality Assurance. Passionate about building scalable, secure digital solutions, I’m seeking opportunities in Software Engineering and Quality Assurance roles to contribute to innovative, impact-driven projects.</h3>
 
 
 
 
 <p align="left"> <a href="https://twitter.com/allancheru64962" target="blank"><img src="https://img.shields.io/twitter/follow/allancheru64962?logo=twitter&style=for-the-badge" alt="Follow me on Twitter" /></a> </p>
 
-- 🔭 I’m currently working on **Expense Tracker/Money Manager App-A personal finance management system (Spring Boot + React) and Autonomous_student _report_system_ai**
+- 🔭 I’m currently working on **TechTots Mobile  Learning Management System Using Spring Boot and Flutter and Redesign of SBM Bank Website Management System **
 
 - 👨‍💻 Find my Project hear on gitup.
 
 - 📝 I regularly write articles on [Hashnode](Hashnode)
 
-- 💬 Ask me about **Html, Css , TailwindCss, Javascript, Java, React, Spring boot ,Microservices, Cloud(Aws &Gcp) , DevOps practices**
+- 💬 Ask me about **Html, Css , TailwindCss, Javascript, Java, React, Spring boot ,Microservices, Cloud(Aws &Gcp) , SQA Skills**
 
 - 📫 How to reach me **https://www.linkedin.com/in/allancheruiyot/ ,,allancheruiyot69@gmail.com,,**
 
